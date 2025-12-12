@@ -1,0 +1,16 @@
+{
+  "assets": {
+    "angry": "bonedog:entity/wolf/wolf_skeleton_angry",
+    "tame": "bonedog:entity/wolf/wolf_skeleton_tame",
+    "wild": "bonedog:entity/wolf/wolf_skeleton"
+  },
+  "spawn_conditions": [
+    {
+      "condition": {
+        "type": "minecraft:biome",
+        "biomes": "#bonedog:wolf/spawns_skeleton_wolf"
+      },
+      "priority": 2
+    }
+  ]
+}
