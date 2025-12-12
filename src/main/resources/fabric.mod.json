@@ -1,44 +1,44 @@
 {
-	"schemaVersion": 1,
-	"id": "bone-dog",
-	"version": "${version}",
-	"name": "Bone Dog",
-	"description": "This is an example description! Tell everyone what your mod is about!",
-	"authors": [
-		"Me!"
-	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
-	"license": "CC0-1.0",
-	"icon": "assets/bone-dog/icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"net.wetnoodle.bonedog.BoneDog"
-		],
-		"client": [
-			"net.wetnoodle.bonedog.BoneDogClient"
-		],
-		"fabric-datagen": [
-			"net.wetnoodle.bonedog.BoneDogDataGenerator"
-		]
-	},
-	"mixins": [
-		"bone-dog.mixins.json",
-		{
-			"config": "bone-dog.client.mixins.json",
-			"environment": "client"
-		}
-	],
-	"depends": {
-		"fabricloader": ">=0.18.2",
-		"minecraft": "~1.21.10",
-		"java": ">=21",
-		"fabric-api": "*"
-	},
-	"suggests": {
-		"another-mod": "*"
-	}
+  "schemaVersion": 1,
+  "id": "bone-dog",
+  "version": "${version}",
+  "name": "Bone Dog",
+  "description": "This is an example description! Tell everyone what your mod is about!",
+  "authors": [
+    "Me!"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/bone-dog/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.wetnoodle.bonedog.BoneDog"
+    ],
+    "client": [
+      "net.wetnoodle.bonedog.BoneDogClient"
+    ],
+    "fabric-datagen": [
+      "net.wetnoodle.bonedog.BoneDogDataGenerator"
+    ]
+  },
+  "mixins": [
+    "bone-dog.mixins.json",
+    {
+      "config": "bone-dog.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
 }
