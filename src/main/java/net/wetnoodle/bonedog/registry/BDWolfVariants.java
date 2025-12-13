@@ -18,11 +18,11 @@ public class BDWolfVariants {
     public static final ResourceKey<WolfVariant> SKELETON = createKey("skeleton");
 
     public static void init() {
-        BDConstants.logWithModId("Initializing wolf variants");
+        BDConstants.log("Initializing wolf variants");
     }
 
     private static ResourceKey<WolfVariant> createKey(String string) {
-        BDConstants.logWithModId("Creating wolf variant keys");
+        BDConstants.log("Creating wolf variant " + string);
         return ResourceKey.create(Registries.WOLF_VARIANT, BDConstants.id(string));
     }
 
