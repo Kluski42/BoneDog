@@ -5,7 +5,7 @@
   "name": "Bone Dog",
   "description": "This is an example description! Tell everyone what your mod is about!",
   "authors": [
-    "Me!"
+    "Wet Noodle"
   ],
   "contact": {
     "homepage": "https://fabricmc.net/",
@@ -32,6 +32,7 @@
       "environment": "client"
     }
   ],
+  "accessWidener": "bonedog.classtweaker",
   "depends": {
     "fabricloader": ">=0.18.2",
     "minecraft": "~1.21.10",
